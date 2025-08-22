@@ -1,0 +1,12 @@
+langchain-core
+PyPDF2
+langchain-google-genai
+langchain-openai
+streamlit
+langchain
+dotenv
+matplotlib
+seaborn
+pandas
+numpy
+plotly
